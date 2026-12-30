@@ -90,7 +90,7 @@ paginate_path:         /page-:num/
 # ========================================================================================
 
 # Sidebar image and theme color of the site.
-accent_image:          /vector_field_background_cropped.png
+accent_image:          /vector_field_background_300_cropped.png
 accent_color:          '#0095FF'
 
 # The string encoding which fonts to fetch from Google Fonts.
