@@ -56,12 +56,12 @@ author:
 
 # Add links to the sidebar.
 menu:
-  - title:             Research and Presentations
-    url:               /research/
-  - title:             CV, Resume, and Coursework
-    url:               /cv/
   - title:             About
     url:               /about/
+  - title:             CV and Coursework
+    url:               /cv/
+  - title:             Research and Presentations
+    url:               /research/
   - title:             Personal Projects
     url:               /personal_projects/
   - title:             Blog
