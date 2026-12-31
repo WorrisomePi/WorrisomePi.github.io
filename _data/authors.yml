@@ -8,7 +8,7 @@ author1:
   # Used at the bottom of each page and at the top of the `about` layout
   # Markdown enabled, can use multiple paragraphs (enabled by `|`)
   about:             |
-   I'm an undergraduate student studying applied mathematics at Texas A&M University. My current research interests are primarily in dynamical systems and math modeling for applications in Earth systems science. 
+   I'm an undergraduate student studying applied mathematics at Texas A&M University. My current research interests are primarily in dynamical systems and math modeling for applications in atmospheric sciences and other Earth systems sciences. I became interested in atmospheric sciences after completing a project about the Lorenz system for my honors differential equations class my first semester at TAMU. Currently, I work with Dr. Alex Robel (Georgia Tech) on a model of couppled Antartic Polynyas. 
  # This photo will be used in the about section
   picture:
     path:            /ScovilleDSr24-719-Edit_square.jpg
