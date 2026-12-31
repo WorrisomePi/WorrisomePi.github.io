@@ -13,9 +13,8 @@ title: Academics
 </ul>
 
 <h1>Relevant Coursework</h1>
-<h2>Currently Enrolled Classes</h2>
+<h2>Currently Enrolled Classes -- SPRING 2027 -- Texas A&M University</h2>
 <p>Courses are listed by topic in the format SUBJ ###: Title (credits)</p>
-<h3>SPRING 2027 -- Texas A&M University<h3>
 <ul>
   <li>MATH 617: Complex Variables I (3)</li>
   <li>MATH 447H: Honors Integration and Measure Theory (3)</li>
