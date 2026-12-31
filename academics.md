@@ -17,11 +17,11 @@ title: Academics
 <p>Courses are listed by topic in the format SUBJ ###: Title (credits)</p>
 <h3>SPRING 2027 -- Texas A&M University<h3>
 <ul>
-  MATH 617: Complex Variables I (3)
-  MATH 447H: Honors Integration and Measure Theory (3)
-  MATH 416H: Honors Modern Algebra II (3)
-  OCNG 451: Mathematical Modeling of Ocean Climate (3)
-  ATMO 202: Weather & Climate Laboratory (1)
+  <li>MATH 617: Complex Variables I (3)</li>
+  <li>MATH 447H: Honors Integration and Measure Theory (3)</li>
+  <li>MATH 416H: Honors Modern Algebra II (3)</li>
+  <li>OCNG 451: Mathematical Modeling of Ocean Climate (3)</li>
+  <li>ATMO 202: Weather & Climate Laboratory (1)</li>
 </ul>
 <h2>Completed Courses</h2>
 <p>Courses are listed by topic in the format SUBJ ###: Title (institution, semester) (credits) (grade recieved) </p>
