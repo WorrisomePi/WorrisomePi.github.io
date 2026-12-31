@@ -58,8 +58,10 @@ author:
 menu:
   - title:             About
     url:               /about/
-  - title:             CV and Coursework
+  - title:             CV
     url:               /cv/
+  - title:             Academics
+    url:               /academics/
   - title:             Research and Presentations
     url:               /research/
   - title:             Personal Projects
