@@ -24,7 +24,7 @@ title: Research
 <h2>TAMU Math Department Directed Reading Program Final Presentation (Presentation), SPRING 2026: </h2>
 <p></p>
 
-<h3>MATH 308H Final Paper on the Lorenz system (Term Paper), FALL 2025: </h3>
+<h2>MATH 308H Final Paper on the Lorenz system (Term Paper), FALL 2025: </h2>
 <p></p>
 
   
